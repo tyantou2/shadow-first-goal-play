@@ -1,0 +1,6 @@
+{
+  "name": "shadow-first-goal-staging",
+  "compatibility_date": "2026-12-16",
+  "assets": { "directory": "./dist" },
+  "previews": {}
+}
